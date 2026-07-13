@@ -1,1 +1,7 @@
-# Data_sciences_projet1
+# Data\_sciences\_projet1
+
+1. Stephin
+2. Mbokolo
+
+
+
